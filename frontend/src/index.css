@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  input {
+    @apply outline-none;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-500 text-white py-3 px-4 rounded-lg font-medium 
+           hover:bg-blue-600 active:bg-blue-700 transition-colors
+           disabled:bg-gray-300 disabled:text-gray-500;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 py-3 px-4 rounded-lg font-medium 
+           hover:bg-gray-300 active:bg-gray-400 transition-colors;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg 
+           focus:border-blue-500 focus:ring-2 focus:ring-blue-200
+           bg-white text-base;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-sm p-4 mb-3;
+  }
+}
